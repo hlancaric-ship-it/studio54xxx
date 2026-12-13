@@ -1,0 +1,12 @@
+Jak použít v AI Studiu (Nano Banana 2, Aspect ratio: 16:9, Resolution: 2K):
+Přetáhni do chatu v tomto pořadí:
+  1. tommy_rogers_karta_v1_k_oprave.jpg (z této složky)
+  2. 04_logo_studio54.png
+
+A zkopíruj tento prompt:
+---
+Edit image 1 cleanly while keeping the exact comic style, Tommy Rogers face/outfit, crowd, disco ball, Czech headers, and exact speech bubble text:
+1. EXPAND / FORMAT CLEANLY TO 16:9 WIDE WIDESCREEN keeping all three panels well proportioned.
+2. FIX THE UPSIDE-DOWN / BACKWARDS DJ EQUIPMENT IN THE MIDDLE PANEL: Rotate the center DJM mixer and both Pioneer CDJ-3000 players 180 degrees so they FACE TOWARD TOMMY ROGERS (away from the viewer), just like in real life! Closest to Tommy's hands and waist are the jogwheels, buttons, and faders; toward the front plexiglass edge facing the camera show ONLY the tilted back casings of the tilted CDJ screens and the sleek front hardware edge (no Pioneer screens facing out at the audience).
+3. FIX THE LOGO ON THE BOOTH FRONT GLASS: Replace "Studio 5" with the FULL accurate golden-white "Studio 54 Legendary After club" logo from image 2 (both digits "54" must be crisp and legible).
+4. FIX RIGHT PANEL TOP ICONS: Keep ONLY ONE crisp golden star next to ONE golden twin-jog DJ mixer icon above Tommy's portrait (delete the duplicate larger DJ mixer icon below them).

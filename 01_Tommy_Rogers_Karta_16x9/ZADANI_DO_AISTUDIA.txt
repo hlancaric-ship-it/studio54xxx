@@ -1,0 +1,33 @@
+NASTAVENÍ V GOOGLE AI STUDIU (https://aistudio.google.com):
+- Model: Nano Banana 2 (gemini-3.1-flash-image)
+- Output: Image
+- Aspect ratio: 16:9
+- Resolution: 2K
+
+1. PŘETÁHNI DO ZPRÁVY TYTO 4 OBRÁZKY Z TÉTO SLOŽKY:
+   - 01_styl_postav.jpg
+   - 02_tommy_fotka.jpg
+   - 03_pulkruhovy_dj_pult_a_zlate_bedny.jpg
+   - 04_pulkruhovy_pult_sikme_stojanky.jpg
+
+2. VLOŽ TENTO TEXT ZADÁNÍ:
+
+Create a 16:9 comic-book character design sheet for our Czech nightclub adventure game in the EXACT vibrant graphic-novel illustration style of image 1 (bold black ink outlines, inked cross-hatching, rich cel-shaded skin and fabric shadows, neon electric-blue, magenta #f700ce, and metallic gold #ffe600 club rim lighting — NOT flat vector art).
+
+Use image 2 as the STRICT facial likeness of TOMMY ROGERS (co-owner & resident DJ): short textured light-brown/ash-blond hair brushed slightly upward/messy on top with shorter sides, masculine square jaw, focused calm green-blue eyes under straight lower brows, slight confident smirk, midnight-navy/black V-neck t-shirt, and NO balloons, NO confetti.
+
+CRITICAL RULES FOR THE STUDIO 54 DJ BOOTH (from images 3 and 4):
+- SEMICIRCULAR / HALF-CIRCLE CURVED BOOTH ("DO PŮLKRUHU"): The Studio 54 DJ booth is strongly curved in a SEMICIRCLE (half-circle arc) with a dark textured stone base, gold-framed rectangular subwoofer grilles near the floor, a curved white counter rim, and a SEMICIRCULAR curved clear plexiglass shield on top! NEVER draw a straight rectangular table!
+- TILTED STANDS IN A SEMICIRCLE: Inside the semicircular booth, the Pioneer CDJ-3000 players and mixer are mounted high on angled black metal stands arranged along the semicircular curve and steeply TILTED (~40 degrees) toward the DJ.
+- 4 METALLIC GOLD SPEAKERS OVERHEAD: Directly above the semicircular booth hang 4 gleaming METALLIC GOLD trapezoidal club speakers with black straps and silver disco balls, with the gold 3D "studio 54 Legendary After club" logos flanking the gold-framed mirror on the dark grey wall behind him.
+
+Set on the dark-charcoal comic showcase board divided cleanly into three panels with neon yellow (#ffe600) and magenta (#f700ce) borders and crisp bold Czech banners ONLY:
+
+1. LEFT PANEL ("POSTAVIČKA DO KLUBU"):
+Full-body standing comic character sprite of Tommy Rogers wearing an open sleek black streetwear jacket over his dark navy V-neck shirt, dark jeans, black club sneakers, pro DJ headphones slung around his neck, golden wristwatch, and a glowing golden VIP star badge on his chest.
+
+2. MIDDLE PANEL ("TOMMY ROGERS V DJ PULTU · STUDIO 54"):
+Dynamic comic shot of Tommy Rogers DJing inside the SEMICIRCULAR curved dark-stone DJ booth (curved white counter rim + semicircular clear plexiglass shield curving around him). The twin Pioneer CDJ-3000 players and center DJM mixer are mounted high on angled stands tilted ~40 degrees toward him along the semicircle. Overhead hang the 4 METALLIC GOLD trapezoidal speakers with black straps and a silver disco ball, with the gold 3D "studio 54" logo on the dark grey wall behind him. Include a crisp white comic speech bubble with clean Czech text: "Tenhle set jede až do čtrnácti. Dáš si na baru, nebo jdem dozadu do VIP?"
+
+3. RIGHT PANEL ("OVĚŘENÝ MAJITEL ★"):
+At top, a crisp glowing golden 5-point star badge and golden twin-jog DJ mixer icon above a sharp Czech portrait/bust of Tommy Rogers in his dark V-neck shirt and DJ headphones, plus 4 neat glowing comic inventory icons below: DJ Headphones, Golden USB, VIP Key, and Owner Club Control star. Accurate Czech diacritics only.

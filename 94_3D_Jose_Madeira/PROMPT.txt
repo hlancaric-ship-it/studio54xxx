@@ -1,0 +1,16 @@
+Create a 16:9 CHARACTER TURNAROUND SHEET that will be converted into a 3D model for a cel-shaded nightclub game.
+
+STYLE: high-end crime-thriller video-game loading-screen illustration -- bold confident black ink outlines, painterly cel shading with 2-3 crisp tone steps, slightly heroic realistic adult proportions, rich but believable colors, like the style of image 1 but more realistic and premium. NOT anime, NOT chibi, NOT flat vector, NOT photorealistic.
+
+CHARACTER: JOSE MADEIRA, DJ. Use image 2 and image 3 as the STRICT facial likeness, head shape, hair and build. Look: very short dark hair, sides and back shaved almost to the skin, slightly longer short top; clean-shaven with light stubble, no beard; athletic broad-shouldered build; confident, chin slightly raised.
+Outfit (image 3): black square sunglasses with dark lenses, plain black short-sleeve polo shirt with a collar and a short button placket, only a tiny dark emblem on the left chest (no lettering), shirt untucked; black skinny jeans with ripped knees (frayed horizontal rips showing skin at both knees); black low-top sneakers with thick white soles and white laces; a plain silver ring on the right hand. No cap, no headphones, no jewellery on the neck.
+
+TATTOO (important, his trademark, copy it faithfully from images 4 and 5, simplified into the illustration style): on the LEFT FOREARM, outer side, a black-and-grey realistic tattoo of a pair of DJ over-ear headphones with a curled cable running towards the wrist. The rest of both arms is bare skin without tattoos. The tattoo must be visible and identical in every view where the left forearm is seen.
+
+LAYOUT: four full-body views of the SAME character side by side, all the same height, feet on the same horizontal line, evenly spaced with clear gaps:
+(1) front view, (2) three-quarter front view turned to his left, (3) exact left side profile, (4) back view (back of the polo, the shaved back of the head, back pockets of the jeans).
+Pose in every view: relaxed A-pose, arms hanging slightly away from the body with a visible gap between arms and torso, hands open and relaxed, legs straight and slightly apart, head straight, neutral calm confident expression, mouth closed.
+
+BACKGROUND: one flat plain light grey #D9D9D9, no floor, no shadows, no gradient, no props, no text, no labels, no frames. The whole figure from the top of the head to the soles is visible in every view with margin around it, filling about 90 % of the image height.
+
+Identical outfit, colors, proportions and details in all four views. No text or lettering anywhere.

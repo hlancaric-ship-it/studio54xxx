@@ -1,0 +1,22 @@
+NASTAVENÍ V GOOGLE AI STUDIU (https://aistudio.google.com):
+- Model: Nano Banana 2 (gemini-3.1-flash-image)
+- Output: Image
+- Aspect ratio: 16:9
+- Resolution: 2K
+
+1. PŘETÁHNI DO ZPRÁVY TYTO 3 OBRÁZKY Z TÉTO SLOŽKY:
+   - 01_posadka_stavajici.jpg
+   - 02_tommy_fotka.jpg
+   - 03_enrico_fotka.jpg
+
+2. VLOŽ TENTO TEXT ZADÁNÍ:
+
+Edit image 1 strictly preserving the exact vibrant comic-book style, 3 panels, left-side customizable boy/girl characters at the mirror, and Czech banners:
+1. In MIDDLE panel ("POSÁDKA KLUBU"):
+- Bottom-left "OČKO" VIP door bouncer: Change his build from wide/muscular to a TALL, SKINNY, BALD bouncer in a black fitted t-shirt sitting by the VIP door, with sharp watchful eyes and small tag "OČKO".
+- Top-right coat-check attendant: Clean his yellow ticket so it ONLY says "#54" (no "BOAT-CHECK") and remove "OCK9" from his vest.
+- Bottom-right toilet duo: Remove "PAILET" from the attendant's shirt pocket.
+2. In RIGHT panel ("ŽIVÍ REŽISÉŘI / OVĚŘENÝ REŽISÉR"):
+- Replace the top DJ portrait with the exact likeness of TOMMY ROGERS from image 2 (short textured sandy-brown/blond hair brushed slightly up, focused calm green-blue eyes, square jaw, dark V-neck tee, pro DJ headphones around his neck/ear, golden VIP star).
+- Replace the bottom older bearded DJ with the exact likeness of ENRICO from image 3 (clean-shaven face with defined cheekbones, bright blue-grey eyes, slight friendly smile, wearing his signature olive-khaki baseball cap with gold crest and red-trimmed brim, heather-grey t-shirt, right-arm tattoo, and pro DJ headphones).
+- Replace the "CUE" bar at top-right with a crisp golden twin-jog DJ controller icon without English text.

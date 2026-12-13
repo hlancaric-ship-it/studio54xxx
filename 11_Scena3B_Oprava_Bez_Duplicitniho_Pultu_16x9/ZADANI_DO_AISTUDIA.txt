@@ -1,0 +1,19 @@
+NASTAVENÍ V GOOGLE AI STUDIU (https://aistudio.google.com):
+- Model: Nano Banana 2 (gemini-3.1-flash-image)
+- Output: Image
+- Aspect ratio: 16:9
+- Resolution: 2K
+
+1. PŘETÁHNI DO ZPRÁVY TYTO 4 OBRÁZKY Z TÉTO SLOŽKY:
+   - 01_stavajici_pohled_z_pultu.jpg
+   - 02_realna_fotka_z_pultu.jpg
+   - 03_realny_naklon_na_stojankach.jpg
+   - 04_celni_pohled_na_stojanky_a_zlate_bedny.jpg
+
+2. VLOŽ TENTO TEXT ZADÁNÍ:
+
+Edit image 1 in the exact bold black-ink and cel-shaded graphic-novel comic style, strictly fixing the SEMICIRCULAR DJ booth geometry, tilted equipment stands, metallic gold speakers, and background layout according to the real Studio 54 photos (images 2, 3, and 4):
+1. SEMICIRCULAR CURVED DJ BOOTH ("PULT DO PŮLKRUHU"): The white counter rim and the clear plexiglass shield ("HAPPY ★ BIRTHDAY") in front of the DJ MUST curve in a strong SEMICIRCLE (half-circle arc wrapping around the DJ, exactly as seen in images 3 and 4) — NOT a straight flat horizontal barrier!
+2. TILTED ON ELEVATED DJ STANDS ALONG THE SEMICIRCLE: Both Pioneer CDJ-3000 players and the center DJM club mixer MUST NOT lie flat on the counter! Mount them high on black angled metal DJ stands arranged along the semicircular curve and steeply TILTED (~40 degrees) directly toward the DJ's face (exactly as seen in images 2 and 3, where the top waveform screens rise above the curved plexiglass shield).
+3. METALLIC GOLD SPEAKERS: Color all hanging trapezoidal club speakers overhead in a rich, gleaming METALLIC GOLD finish with black straps.
+4. NO DUPLICATE DJ BOOTH IN BACKGROUND: Looking out over the semicircular clear plexiglass shield into the club hall, completely REMOVE the duplicate stone DJ booth from the background and show the open dark wooden dancefloor, the central square mirror pillar, the raised left stage with yellow/gold step trim, cognac-brown leather sofas and the red-top/blue-pillar cocktail table, and the long S-curved stone bar with white top on the right. Clean 16:9 game background with NO HUD bar and NO speech bubbles.

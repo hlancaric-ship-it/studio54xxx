@@ -1,0 +1,3 @@
+Image 1 is a CHARACTER PARTS SHEET (body template). Dress ONLY the parts in image 1 in the following clothing item, keeping every part EXACTLY in the same position, size, pose and outline as in image 1, the same green background and the same layout. Do not change the head, face sheet, skin or anything that the item does not cover. No text.
+
+CLOTHING ITEM: <sem napis vec, napr. "lilac oversized hoodie with drawstrings, sleeves to the wrists">

@@ -1,0 +1,13 @@
+NASTAVENÍ V GOOGLE AI STUDIU (https://aistudio.google.com):
+- Model: Nano Banana 2 (gemini-3.1-flash-image)
+- Output: Image
+- Aspect ratio: 3:4
+- Resolution: 2K
+
+1. PŘETÁHNI DO ZPRÁVY TYTO 2 OBRÁZKY Z TÉTO SLOŽKY:
+   - 01_styl_postav.jpg
+   - 02_enrico_fotka.jpg
+
+2. VLOŽ TENTO TEXT ZADÁNÍ:
+
+A tight chest-up comic-book character portrait of ENRICO (founder, co-owner & resident DJ of Studio 54 Prague) for an in-game dialogue card, matching the exact bold-inked cel-shaded graphic-novel style of image 1 (deep inked shadows, crisp highlights, vibrant club rim lighting). Strictly match the exact likeness from image 2: athletic muscular build, short blond/silver-blond hair styled upward, stylish blue-tinted metal-frame aviator sunglasses, charismatic confident smirk, fitted black collared polo shirt with a clean white-outlined "54" chest logo, pro black-and-gold DJ headphones resting around his neck, and a crisp golden 5-point "MAJITEL" star pin on his chest. Warm metallic-gold and electric-blue club bokeh background. Clean artwork with NO extra text, NO watermark.

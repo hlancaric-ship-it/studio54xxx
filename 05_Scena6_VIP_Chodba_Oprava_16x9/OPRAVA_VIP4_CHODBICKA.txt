@@ -1,0 +1,9 @@
+Jak použít v AI Studiu (Nano Banana 2, Aspect ratio: 16:9, Resolution: 2K):
+Přetáhni do chatu:
+  1. scena_6_vip_chodba_gauc.jpg (z této složky)
+
+A zkopíruj tento prompt:
+---
+Edit image 1 cleanly keeping the exact hallway, black tufted leather couch on the right beneath the posters, bar window "OKÝNKO NA BAR", VIP 1 and VIP 2 doors on the left, characters, bubbles, and bottom HUD:
+1. Directly to the RIGHT of the right-hand "WC" door on the back wall (between the right WC door and the right hallway corner), CUT OPEN a clear dark receding doorway/corridor turning slightly back into the rear VIP 4 room (dim purple/gold glow inside that back corridor).
+2. Clean up the 3rd door label on the far left wall so it clearly reads "VIP 3".

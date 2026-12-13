@@ -1,0 +1,36 @@
+NASTAVENÍ V GOOGLE AI STUDIU (https://aistudio.google.com):
+- Model: Nano Banana 2 (gemini-3.1-flash-image)
+- Output: Image
+- Aspect ratio: 16:9
+- Resolution: 2K
+
+====================================================================
+VARIANTA A — RYCHLÁ OPRAVA TVÉ KARTY (zachová Enrica v černém polo 54 a aviatorkách, ale zhubne mu ruce a předělá pult na PŮLKRUH se šikmými stojánky a zlatými bednami):
+====================================================================
+1. Přetáhni do AI Studia tyto 3 obrázky z této složky:
+   - 00_karta_k_oprave_pultu_a_rukou.jpg
+   - 03_pulkruhovy_dj_pult_a_zlate_bedny.jpg
+   - 05_pulkruhovy_pult_sikme_stojanky.jpg
+
+2. Vlož tento text:
+
+Edit image 1 keeping the exact 3-panel layout, Czech banners, speech bubble, and comic art style, fixing ONLY these 3 things according to the real Studio 54 photos (images 2 and 3):
+1. SLIM ARMS & LEAN BUILD ON ENRICO (Left & Middle panels): Enrico is SLIM and LEAN in real life — make his arms, biceps, forearms, and shoulders noticeably thinner and leaner (normal slim DJ build, NO bulky bodybuilder muscles or Popeye forearms!).
+2. SEMICIRCULAR CURVED DJ BOOTH ("PULT DO PŮLKRUHU" in Middle panel): Replace the boxy straight rectangular glass table with the real Studio 54 SEMICIRCULAR (half-circle arc) curved DJ booth from images 2 and 3 — dark textured stone curved base, curved white counter top rim, and a SEMICIRCULAR curved clear plexiglass shield wrapping around him in a smooth half-circle arc!
+3. TILTED CDJs ON STANDS + METALLIC GOLD SPEAKERS (Middle panel): Mount the two Pioneer CDJ-3000 players and center DJM mixer high on angled black metal DJ stands arranged along the semicircle and steeply TILTED (~40 degrees) toward Enrico (NOT lying flat on the table!). Recolor the two overhead hanging club speakers to gleaming METALLIC GOLD with black straps (matching image 2). Keep everything else identical.
+
+
+====================================================================
+VARIANTA B — NOVÁ KARTA ENRICA PODLE FOTKY Z MÁCHÁČE (hubený Enrico v khaki kšiltovce, šedém tričku + PŮLKRUHOVÝ pult se šikmými stojánky a 4 zlatými bednami):
+====================================================================
+1. Přetáhni do AI Studia tyto 4 obrázky z této složky:
+   - 00_karta_k_oprave_pultu_a_rukou.jpg
+   - 02_enrico_fotka.jpg
+   - 03_pulkruhovy_dj_pult_a_zlate_bedny.jpg
+   - 05_pulkruhovy_pult_sikme_stojanky.jpg
+
+2. Vlož tento text:
+
+Edit image 1 keeping the exact 3-panel comic layout, Czech headers, and bottom-right icons, updating Enrico and the DJ booth to match images 2, 3, and 4:
+1. SLIM ENRICO FROM IMAGE 2 (All 3 panels): Update Enrico's face, slim physique (thin lean arms, NO big muscles!), and outfit to match image 2: lean clean-shaven face with defined cheekbones, blue-grey eyes, olive-khaki baseball cap with gold embroidered crest and red-trimmed brim, heather-grey crew-neck t-shirt with white "54" logo and subtle right-arm tattoo, pro DJ headphones around his neck, and golden "MAJITEL" star pin.
+2. SEMICIRCULAR DJ BOOTH + TILTED STANDS + GOLD SPEAKERS (Middle panel): Replace the straight rectangular booth with the real SEMICIRCULAR (half-circle curved) Studio 54 DJ booth from images 3 and 4 (curved dark stone base, curved white counter rim, semicircular curved clear plexiglass shield). Mount the twin Pioneer CDJ-3000s and DJM mixer high on angled stands along the semicircle, steeply TILTED (~40 degrees) toward Enrico. Color the hanging trapezoidal speakers overhead in gleaming METALLIC GOLD with black straps.

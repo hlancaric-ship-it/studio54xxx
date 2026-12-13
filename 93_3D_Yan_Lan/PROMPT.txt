@@ -1,0 +1,22 @@
+Create a 16:9 CHARACTER TURNAROUND SHEET that will be converted into a 3D model for a cel-shaded nightclub game.
+
+STYLE: high-end crime-thriller video-game loading-screen illustration -- bold confident black ink outlines, painterly cel shading with 2-3 crisp tone steps, slightly heroic realistic adult proportions, rich saturated but believable colors, like the style of image 1 but more realistic and premium. NOT anime, NOT chibi, NOT flat vector, NOT photorealistic.
+
+CHARACTER: YAN LAN, DJ and producer. Use image 2 and image 3 as the STRICT facial likeness, hair, beard and build. Outfit: red snapback cap with a small embroidered monster-grin emblem (no lettering), black aviator sunglasses, short dark beard, white short-sleeve T-shirt with subtle horizontal stripes, dark slim jeans, black sneakers, black over-ear DJ headphones resting around the neck.
+
+TATTOOS (important, copy them faithfully from the reference photos, simplified into the illustration style):
+- LEFT ARM: a full-colour tattoo sleeve from the wrist up to the shoulder (images 4-7): watercolour splashes in turquoise, teal, green, yellow and pink, the big black lettering "LUCKY LUCIANO" running along the forearm, stars (green, yellow, white), a clock face, honeycomb hexagons, a red gem shape and a diamond near the elbow, puzzle pieces and dark black shading on the upper arm towards the shoulder, a small black sound-wave shape near the wrist. The sleeve continues under the T-shirt sleeve.
+- RIGHT ARM: a single grey-black anatomical heart with ribbon banners on the forearm (image 8), the rest of the right arm is bare.
+The tattoos must be visible and identical in every view where that arm is seen, including the front view.
+
+Face and build: image 2 and image 3; he has a full dark beard with grey in it and is bald under the cap.
+
+LAYOUT: four full-body views of the SAME character side by side, all the same height, feet on the same horizontal line, evenly spaced with clear gaps:
+(1) front view, (2) three-quarter front view turned to his left, (3) exact left side profile, (4) back view.
+Pose in every view: relaxed A-pose, arms hanging slightly away from the body with a visible gap between arms and torso, hands open and relaxed, legs straight and slightly apart, head straight, neutral calm expression, mouth closed.
+
+BACKGROUND: one flat plain light grey #D9D9D9, no floor, no shadows, no gradient, no props, no text, no labels, no frames. The whole figure from cap to soles is visible in every view with margin around it, filling about 90 % of the image height.
+
+Identical outfit, colors, proportions and details in all four views. No text anywhere except the tattoo lettering "LUCKY LUCIANO" on the left forearm (spelled exactly like that).
+
+LEFT HAND (important, part of his real look, show it naturally and respectfully in every view where the hand is visible): the middle finger and the ring finger are shortened to short stumps ending around the middle knuckle; the index finger, little finger and thumb are full length. The right hand has all five normal fingers. See reference photo 09.

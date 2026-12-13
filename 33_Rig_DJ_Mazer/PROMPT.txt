@@ -1,0 +1,26 @@
+Create a 16:9 CHARACTER PARTS SHEET (cut-out puppet for 2D skeletal animation) for a comic nightclub game, in the EXACT graphic-novel style of image 1 (bold black ink outlines, inked cross-hatching, cel-shaded skin and fabric -- NOT flat vector, NOT anime).
+
+CHARACTER: MAZER (guest DJ). Use image 2 (photo) as the STRICT facial likeness, hair, build and outfit. Wherever the legs or arms are bare, the thigh/upper-arm piece ends with the natural rounded skin or fabric at the knee/elbow and the shin/forearm piece continues it. Hair, cap or headwear is part of the HEAD piece and of all 12 face heads.
+
+BACKGROUND (CRITICAL): one perfectly flat pure chroma-green #00FF00 everywhere. No shadows, no glow, no gradient, no borders, no frames, no text, no labels, no numbers.
+
+LAYOUT (fixed, always the same):
+LEFT THIRD - REFERENCE: the complete figure, front view, A-pose: arms hanging slightly away from the body with a clear green gap, legs slightly apart with a green gap, feet on one line, head straight, mouth closed. Fills ~90 % of the image height.
+
+MIDDLE THIRD - SEPARATE BODY PARTS, each part a separate island with green space around it, drawn at EXACTLY the same scale as the reference figure, all facing the viewer:
+ - TORSO without arms and without head: neck stump to hips. The clothing is drawn COMPLETE, including the side areas and armpits that the arms would normally cover (the shirt continues under where the arms were). Slightly extended at the shoulders and hips so it overlaps the joints.
+ - HEAD with hair/cap and neck, no shoulders.
+ - LEFT ARM in two pieces: upper arm (shoulder to elbow, with a rounded overlap at the elbow) and forearm with the open relaxed hand (elbow to fingertips, rounded at the elbow).
+ - RIGHT ARM in the same two pieces.
+ - LEFT LEG in two pieces: thigh (hip to knee, rounded overlap at the knee, trousers drawn complete) and shin with the shoe (knee to sole).
+ - RIGHT LEG in the same two pieces.
+ Every joint end is drawn as a full rounded cap of the same clothing/skin (no cut edge), so pieces can overlap and rotate without gaps.
+
+RIGHT THIRD - FACE SHEET: 12 identical head crops in a 4x3 grid, same size, angle and position, only mouth and eyelids change:
+ Row 1: (1) closed M/B/P, (2) slightly open E/I, (3) wide open A, (4) round O.
+ Row 2: (5) pursed U/W, (6) teeth on lower lip F/V, (7) teeth together S/Z/C, (8) tongue behind teeth L/T/D/N.
+ Row 3: (9) closed smile, (10) open laughing smile, (11) eyes half closed, (12) eyes closed (blink).
+
+Same outfit and colours on every part. Zero text anywhere.
+
+STRICT PART RULES: exactly 10 separate pieces in the middle third (head, torso, left upper arm, left forearm+hand, right upper arm, right forearm+hand, left thigh, left shin+shoe, right thigh, right shin+shoe), each piece a separate island with at least 40 px of green between it and every other piece - no piece touches another. NO BALL JOINTS, no mannequin spheres, no visible hinge discs: elbow and knee ends are the natural continuation of the sleeve, trouser leg or skin, just rounded off. No extra or duplicated limbs.

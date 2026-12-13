@@ -1,0 +1,11 @@
+Google AI Studio (aistudio.google.com)
+Model: Nano Banana 2 (gemini-3.1-flash-image)
+Vystup: Image
+Pomer stran (Aspect ratio): 3:4
+Rozliseni (Resolution): 2K
+
+Pretahni fotky presne v tomto poradi:
+  1. 01_styl_postav.jpg
+  2. 02_tommy_fotka.jpg
+
+Pak zkopiruj cely obsah souboru PROMPT.txt (Cmd+A -> Cmd+C).

@@ -1,0 +1,20 @@
+Google AI Studio (aistudio.google.com)
+Model: Nano Banana 2 (gemini-3.1-flash-image)
+Vystup: Image
+Pomer stran (Aspect ratio): 16:9
+Rozliseni (Resolution): 2K (kdyz je 4K, dej 4K)
+
+Pretahni fotky presne v tomto poradi:
+  1. 01_styl_postav.jpg
+  2. 02_podoba.jpg
+  3. 03_podoba_2.jpg
+
+Pak zkopiruj cely obsah souboru PROMPT.txt (Cmd+A -> Cmd+C), vloz a spust.
+
+Vysledek uloz do teto slozky jako:  rig_dj_yoppa_parrot.png
+Kontrola pred ulozenim:
+  - pozadi cele ciste zelene, zadny stin ani kruh pod nohama
+  - ruce i nohy oddelene od tela zelenou mezerou, ruce prazdne
+  - vpravo 12 hlav, vsechny stejne velke a na stejnem miste, meni se jen pusa a oci
+  - nikde zadny text
+Kdyz neco nesedi, napis do AI Studia jen opravu (napr. "keep exactly the same, only remove the shadow under the feet").

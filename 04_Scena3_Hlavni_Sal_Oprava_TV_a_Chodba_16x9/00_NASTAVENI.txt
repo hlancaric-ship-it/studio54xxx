@@ -1,0 +1,12 @@
+Google AI Studio (aistudio.google.com)
+Model: Nano Banana 2 (gemini-3.1-flash-image)
+Vystup: Image
+Pomer stran (Aspect ratio): 16:9
+Rozliseni (Resolution): 2K
+
+Pretahni fotky presne v tomto poradi:
+  1. 01_hlavni_sal_stavajici.jpg
+  2. 02_tvuj_zakres_vyrezu.jpg
+  3. 03_realna_fotka_hloubky.jpg
+
+Pak zkopiruj cely obsah souboru PROMPT.txt (Cmd+A -> Cmd+C).

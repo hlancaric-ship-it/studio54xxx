@@ -1,0 +1,5 @@
+Obleceni a doplnky pro hrace (vymenitelne):
+1. Az bude hotova sablona tela (90 muz / 91 zena = rig_telo_sablona_*.png), vloz ji do AI Studia jako obrazek 1.
+2. Vloz PROMPT_vzor.txt a misto <...> napis jednu vec (mikina, bunda, kalhoty, boty, kseftovka, bryle, retez...).
+3. Vysledek uloz sem jako obl_<muz|zena>_<vec>.png (napr. obl_muz_mikina_fialova.png).
+Hra si pak dily vec po veci navlece na postavu - kazdou vec jde samostatne vymenit.

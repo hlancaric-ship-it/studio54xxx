@@ -1,0 +1,5 @@
+Edit image 1 cleanly following the owner's markup in image 2 (remove ALL green/red markup annotations):
+1. Make the entire VIP hallway noticeably NARROWER and more intimate in perspective.
+2. Completely REMOVE the double doors and "VELKÉ VIP 4" sign on the right wall (crossed out in green X). Along that right wall directly past the "OKÝNKO NA BAR" pass-through window and beneath the framed club posters, place a sleek black tufted leather bench couch flush along the right wall.
+3. On the far back wall, keep the two closed "WC" doors side-by-side ("WC"), and directly to the RIGHT of the right-hand WC door (where the green vertical doorway box is drawn) open a narrow dimly lit hallway corridor leading deeper toward the back into VIP 4.
+4. Keep the closed padded doors on the left wall labeled cleanly "VIP 1", "VIP 2", and "VIP 3" (fix "VAP 5" to "VIP 3"), the two playable comic characters with crisp Czech speech bubbles, and the bottom Czech HUD.

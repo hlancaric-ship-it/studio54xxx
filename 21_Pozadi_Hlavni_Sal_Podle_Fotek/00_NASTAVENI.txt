@@ -1,0 +1,17 @@
+Google AI Studio (aistudio.google.com)
+Model: Nano Banana 2 (gemini-3.1-flash-image)
+Vystup: Image
+Pomer stran: 16:9
+Rozliseni: 2K
+
+Pretahni fotky PRESNE v poradi cisel (01, 02, 03 ...).
+Pak zkopiruj cely PROMPT.txt (Cmd+A, Cmd+C), vloz a spust.
+
+Vysledek uloz do teto slozky jako:  bg_hlavni_sal.png
+Kontrola pred ulozenim:
+  - nikde zadny text, pismena ani logo
+  - je noc, klub sviti (ne jako ve dne)
+  - rozmisteni sedi s fotkami
+  - mezi koncem DJ pultu a zdi pod televizi je volny pruchod (do L), posledni gauc tam neni
+  - zed s televizi je zavrena, zadna dira
+Kdyz neco nesedi, napis do AI Studia jen opravu, napr. "keep everything the same, only remove the text on the wall".

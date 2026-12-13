@@ -1,0 +1,16 @@
+NASTAVENÍ V GOOGLE AI STUDIU (https://aistudio.google.com):
+- Model: Nano Banana 2 (gemini-3.1-flash-image)
+- Output: Image
+- Aspect ratio: 16:9
+- Resolution: 2K
+
+1. PŘETÁHNI DO ZPRÁVY OBRÁZKY Z TÉTO SLOŽKY:
+   - 01_scena3_hlavni_sal.jpg (nebo 02_ciste_pozadi_hlavni_sal.jpg)
+   - 03_realna_fotka_zlatych_beden.jpg
+   - 04_realny_naklon_prehravacu_na_stojankach.jpg
+
+2. VLOŽ TENTO TEXT ZADÁNÍ:
+
+Edit image 1 preserving every single character, furniture piece, stone texture, and detail 1:1, with two exact real-world fixes from images 2 and 3:
+1. METALLIC GOLD SPEAKERS: Recolor ALL 4 hanging trapezoidal club speakers overhead and the lower subwoofer speaker grilles on the stone DJ booth to a rich, gleaming METALLIC GOLD finish with black straps, matching the gold 3D "studio 54" wall logos and gold mirror frames.
+2. TILTED CDJs & MIXER ON STANDS: Inside the curved stone DJ booth behind the clear plexiglass shield, show the Pioneer CDJ players and mixer mounted high on angled black metal DJ stands, steeply TILTED (~40 degrees) toward the DJ (with the black angled backs and "Pioneer DJ" logos visible above the plexiglass rim, exactly like in images 2 and 3, NOT lying flat on the counter). Keep everything else 100% identical.

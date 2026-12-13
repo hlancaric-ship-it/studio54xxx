@@ -1,0 +1,7 @@
+Jak použít v AI Studiu (Nano Banana 2, Aspect ratio: 16:9, Resolution: 2K):
+Přetáhni do chatu v tomto pořadí:
+  1. enrico_karta_v1_k_oprave.jpg (z této složky)
+  2. 04_logo_studio54.png (případně 04_logo ze složky hry)
+
+A zkopíruj tento prompt:
+---
